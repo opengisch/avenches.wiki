@@ -7,34 +7,3 @@ One goal of _AVENTICUM-GIS_ is to gather information of individual architectural
 * **entity** describes elements regarding their architectural function
 * **dating** describes zones related to their hypothetical or determined age
 
-Tree view: 
-+ deterioration
-    - chipping
-    - missing joint
-    - crack
-    - lacuna
-
-+  intervention
-    - demolition
-    - filling
-    - drainage
-    - reconstitution
-    - rejointing
-
-+ materials
-    - calcalrious
-        - calcaire hautrivien
-        - tuff
-    - molassic
-        - grès coquillier
-
-+ entity
-    - maçonnerie
-    - chappe
-
-+ dating
-    - romain
-    - 1910-1920
-    - 2012
-
-
