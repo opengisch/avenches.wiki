@@ -1,9 +1,7 @@
 Todays work in preservation requires careful documentation in form of photographs, drawings, reports and numerical data from analysis.
-The goal of _AVENTICUM-GIS_ is to gather information of individual architectural surfaces in regards to the state conservation, the results of analytical methods as well as  interventions for conservation and restoration.
+One goal of _AVENTICUM-GIS_ is to gather information of individual architectural surfaces in regards to the state conservation, the results of analytical methods as well as interventions of conservation and restoration.
 
-The information entry is structured in a hierarchical way. This will permit an easy evolution of information groups and information:
-
-* **deteriotration** describes phenomena related a change of the documented material
+* **deteriotration** describes phenomena related to a change of the documented material
 * **intervention** describes restorative, remedial and preventive actions
 * **materials** describes the different materials present
 * **entity** describes elements regarding their architectural function
