@@ -1,5 +1,3 @@
-##  Living in a 3d world and annotating in 2d
-
 At the archaeological site we and the monuments live in the 3-dimentional space.
 Nevertheless for the purpose of documentation we define the areas of visual documentation as surfaces which can be parallel or perpendicular to the ground.
 
